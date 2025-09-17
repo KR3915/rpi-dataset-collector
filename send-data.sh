@@ -13,4 +13,4 @@ REMOTE_DIR="/home/kr3915/dataset/"
 scp -r "${SOURCE_DIR}" "${REMOTE_USER}@${REMOTE_HOST}:${REMOTE_DIR}"
 # Přenos složky přes rsync (včetně podadresářů a všech souborů)
 
-echo "✅ Složka byla synchronizována na $REMOTE_HOST:$REMOTE_DIR"
+echo "Složka byla synchronizována na $REMOTE_HOST:$REMOTE_DIR"
