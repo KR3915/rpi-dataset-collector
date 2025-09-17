@@ -45,7 +45,9 @@ if __name__ == "__main__":
             SAVE_DIR = os.path.join(HOME_DIR, 'dataset', 'plastic')
         elif let == "2":
             SAVE_DIR = os.path.join(HOME_DIR, 'dataset', 'paper')
-        elif let == "3":
+        elif let == '3':
+            SAVE_DIR = os.path.join(HOME_DIR, 'dataset', 'metal')
+        elif let == "4":
             SAVE_DIR = os.path.join(HOME_DIR, 'dataset', 'generic')
         
         if SAVE_DIR:
