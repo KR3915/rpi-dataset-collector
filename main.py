@@ -1,7 +1,7 @@
 from picamzero import Camera
 from time import sleep
 import os
-
+import subprocess
 
 HOME_DIR = os.environ['HOME']
 
@@ -12,7 +12,7 @@ HOME_DIR = os.environ['HOME']
 
 cam = Camera()
 cam.start_preview()
-
+cam.still_size = (224, 224)
 def get_next_filename(save_dir):
     i = 1
     while True:
@@ -23,8 +23,6 @@ def get_next_filename(save_dir):
 
 def capture_image(save_dir):
           # Wait for user to press Enter
-    input("Press Enter to capture an image...")
-    # Find the next available filename
     capture_path = get_next_filename(save_dir)
     # Take a picture and save it
     cam.take_photo(capture_path)
@@ -35,7 +33,7 @@ def capture_image(save_dir):
 
 if __name__ == "__main__":
     while True:
-        let = input("input what is this pc, press Q to quit: ")
+        let = input("input what is this pc| 1 plast| 2 papir| 3 metal| 4 smes|, press Q to quit: ")
         if let == "Q":
             print("Quitting...")
             break
